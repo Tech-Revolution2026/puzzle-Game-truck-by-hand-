@@ -1,0 +1,20 @@
+{
+  "name": "El Kontrollü Block Puzzle",
+  "short_name": "Block Puzzle",
+  "description": "Masaüstünde ve telefonda el işaretleriyle veya dokunmatikle oynanan AR Block Puzzle oyunu.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
